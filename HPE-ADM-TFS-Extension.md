@@ -1,0 +1,22 @@
+Welcome to the ADM-TFS-Extension wiki!
+
+This plugin allows the Microsoft Team Foundation Server CI system to trigger HP(E) tests using UFT from the local file system, from ALM, or from the ALM Test Lab module. In addition, you can also use the Extension to prepare the testing environment before running a test set from the ALM Test Lab.
+
+**What do you want to do?**
+
+Install the TFS Extension
+* Run a test on the local file system
+* Run a test from ALM
+* Run a test from the ALM Test Lab
+* Run a test 
+
+This extension currently supports:
+UFT 14.00
+
+
+### System prerequisites
+
+In order to use this plugin you  must have:
+* UFT installed on the same computer as the Extension
+* Powershell version 4.0 or higher
+* JRE installed with the **Path** environment variable pointing to the JRE installation fol
