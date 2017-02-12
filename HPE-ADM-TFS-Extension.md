@@ -8,7 +8,7 @@ Install the TFS Extension
 * Run a test on the local file system
 * Run a test from ALM
 * Run a test from the ALM Test Lab
-* Run a test 
+* Prepare the application environment for a test running from the ALM Test Lab
 
 This extension currently supports:
 UFT 14.00
