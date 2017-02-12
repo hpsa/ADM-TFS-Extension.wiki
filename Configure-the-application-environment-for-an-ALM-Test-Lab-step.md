@@ -19,11 +19,11 @@ For details on permissions, see Application Lifecycle Management Administrator G
     * **Create a new configuration named:**  Enter a name for the configuration. If you select this option, enter the values in the specified fields.
     * **Use an existing configuration ID:**  Enter the ID of your AUT Environment configuration in ALM. 
 
-For details on the available options, click the Information bubble.
+    For details on the available options, click the Information bubble.
 
 1. Expand the Parameters section and enter the AUT Environment parameters you want to update for the configuration. You are limited to 10 parameters for this task. If your test sets include more than 10 parameters, add another step.
 
-**NOTE:** You must individually (one-by-one) select each parameter and specify the parameter details. Not selecting or providing a parameter value for any parameter will cause the specified parameters to not be used.
+   **NOTE:** You must individually (one-by-one) select each parameter and specify the parameter details. Not selecting or providing a parameter value for any parameter will cause the specified parameters to not be used.
 
 1. Configure the CI system control options for the step, including:
     * **Enabled:** Specify whether the step should be run as part of this build
