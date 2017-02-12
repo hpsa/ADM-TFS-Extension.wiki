@@ -4,7 +4,7 @@ This plugin allows the Microsoft Team Foundation Server CI system to trigger HP(
 
 **What do you want to do?**
 
-Install the TFS Extension
+* [Install the TFS Extension](https://github.com/hpsa/ADM-TFS-Extension/wiki/Installing-the-ADM-TFS-Extension)
 * Run a test on the local file system
 * Run a test from ALM
 * Run a test from the ALM Test Lab
