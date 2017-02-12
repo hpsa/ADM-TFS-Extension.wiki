@@ -11,6 +11,7 @@ This plugin allows the Microsoft Team Foundation Server CI system to trigger HP(
 * [Prepare the application environment for a test running from the ALM Test Lab](https://github.com/hpsa/ADM-TFS-Extension/wiki/Configure-the-application-environment-for-an-ALM-Test-Lab-step)
 
 
+
 **This extension currently supports:**
 * UFT 14.00
 
