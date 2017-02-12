@@ -5,9 +5,9 @@ You can run UFT tests stored on the file system, doing the following:
 1. From the Test tab, select the **HPE UFT File system Execution** task and click **Add**. A new, empty task is added in red as part of your build plan.
 1. Click **Close** to edit your build step.
 1. Provide the following information for your build step:
-    * * ****Description**** (optional): By default, the TFS CI system uses a preset descriptor for the task. Click the Rename button  and provide a more meaningful name for your step. 
-    * * ****Tests:**** The test, test batch file, or folder containing the tests to run. For multiple tests, the test path or test name should be separated by a comma.
-    * * ****Timeout:**** The amount of time (in seconds) to wait if there is a problem opening or running a test. If the field is left blank, there is no tiemout.
+    * **Description** (optional): By default, the TFS CI system uses a preset descriptor for the task. Click the Rename button  and provide a more meaningful name for your step. 
+    * **Tests:** The test, test batch file, or folder containing the tests to run. For multiple tests, the test path or test name should be separated by a comma.
+    * **Timeout:** The amount of time (in seconds) to wait if there is a problem opening or running a test. If the field is left blank, there is no tiemout.
  
 1. From the ****Utility**** tab, add a ****Copy/Publish Artifact**** step and specify the options for this step.
 1. Configure the CI system control options for the step, including:
