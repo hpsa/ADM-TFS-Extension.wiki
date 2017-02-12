@@ -1,0 +1,20 @@
+You can run UFT tests stored on the file system, doing the following:
+
+1. 1. In your build, add an additional build step and place the step in the correct place in the build order.
+1. 1. In the Task catalogue, select the **Test** tab. A list of all available test tasks is displayed
+1. 1. From the Test tab, select the **HPE UFT File system Execution** task and click **Add**. A new, empty task is added in red as part of your build plan.
+1. 1. Click **Close** to edit your build step.
+1. 1. Provide the following information for your build step:
+* * ****Description**** (optional): By default, the TFS CI system uses a preset descriptor for the task. Click the Rename button  and provide a more meaningful name for your step. 
+* * ****Tests:**** The test, test batch file, or folder containing the tests to run. For multiple tests, the test path or test name should be separated by a comma.
+* * ****Timeout:**** The amount of time (in seconds) to wait if there is a problem opening or running a test. If the field is left blank, there is no tiemout.
+ 
+1. 1. From the ****Utility**** tab, add a ****Copy/Publish Artifact**** step and specify the options for this step.
+1. 1. Configure the CI system control options for the step, including:
+* * ****Enabled:**** Specify whether the step should be run as part of this build
+* * ****Continue on error: ****Instructs the CI system to stop or continue the build if there is an error on this step.
+* * ****Always run:**** Instructs the CI system to always run this step
+* * ****Timeout:**** The number of minutes that the step is allowed to run before the server cancels the task. A zero value indicates an infinite timeout.
+
+1. 1. View the test results. After a test run, UFT automatically saves the run results as an artifact with the build. Navigate to the build artifacts specified in the Copy/Publish Artifact step and locate the ****results.html**** file to view the test results.
+
