@@ -10,8 +10,9 @@ This plugin allows the Microsoft Team Foundation Server CI system to trigger HP(
 * [Run a test from the ALM Test Lab](https://github.com/hpsa/ADM-TFS-Extension/wiki/Run-UFT-tests-from-the-ALM-Test-Lab)
 * [Prepare the application environment for a test running from the ALM Test Lab](https://github.com/hpsa/ADM-TFS-Extension/wiki/Configure-the-application-environment-for-an-ALM-Test-Lab-step)
 
-This extension currently supports:
-UFT 14.00
+
+**This extension currently supports:**
+* UFT 14.00
 
 
 ### System prerequisites
@@ -19,4 +20,4 @@ UFT 14.00
 In order to use this plugin you  must have:
 * UFT installed on the same computer as the Extension
 * Powershell version 4.0 or higher
-* JRE installed with the **Path** environment variable pointing to the JRE installation fol
+* JRE installed with the **Path** environment variable pointing to the JRE installation folder
