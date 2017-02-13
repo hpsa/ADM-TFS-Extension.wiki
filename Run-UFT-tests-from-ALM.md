@@ -1,4 +1,4 @@
-You can run UFT tests saved in ALM by doing the following:
+You run UFT tests saved in ALM by doing the following:
 
 1. In your build, add an additional build step and place the step in the correct place in the build order.
 1. In the Task catalogue, select the **Test** tab. A list of all available test tasks is displayed.
