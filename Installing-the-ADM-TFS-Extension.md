@@ -1,6 +1,8 @@
 Before you can run UFT tests as part of your build on a TFS CI system, you have to install the Extension on your TFS server and configure the agent.
 
-**NOTE:** You must have Administrator privileges to install the Extension.
+**NOTE:** 
+* You must have Administrator privileges to install the Extension.
+* To use the ADM TFS Extension, you must use the TFS Agent in UI mode by double-clicking it to start the agent. Ensure that you set this option in the **config.cmd** script.
 
 1. Install UFT on the machine that hosts the TFS server.
 1. Download the TFS extension files: [https://github.com/hpsa/ADM-TFS-Extension/tree/master/installation](https://github.com/hpsa/ADM-TFS-Extension/tree/master/installation)
