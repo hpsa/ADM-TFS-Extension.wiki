@@ -10,7 +10,7 @@ To set the configuration, do the following:
     * **Description** (optional):  By default, the TFS CI system uses a preset descriptor for the task. Click the **Rename** button  and provide a more meaningful name for your step. 
     * **ALM server:** The ALM server from which to run the test. The ALM server address must be in the format: *http://<ALM server name or IP>:<port>/qcbin*.
     * **User name:**  The ALM user name to use to access the server. Ensure that the ALM user specified in this task has the correct permissions to open and run the UFT tests.
-For details on permissions, see Application Lifecycle Management Administrator Guide.
+For details on permissions, see the *[Application Lifecycle Management Administrator Guide](http://alm-help.saas.hpe.com/en/12.53/online_help/Content/alm_ag.htm)*.
     * **Password:**  The password for the ALM user specified above. 
     * **Domain:**  The domain in the ALM server where the project containing the tests is stored. 
     * **Project:**  The project containing the tests. 
@@ -19,7 +19,7 @@ For details on permissions, see Application Lifecycle Management Administrator G
     * **Create a new configuration named:**  Enter a name for the configuration. If you select this option, enter the values in the specified fields.
     * **Use an existing configuration ID:**  Enter the ID of your AUT Environment configuration in ALM. 
 
-    For details on the available options, click the Information bubble.
+    For details on the available options, click the question icon to the next of the option.
 
 1. Expand the Parameters section and enter the AUT Environment parameters you want to update for the configuration. You are limited to 10 parameters for this task. If your test sets include more than 10 parameters, add another step.
 
