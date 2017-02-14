@@ -4,7 +4,7 @@ You can run UFT tests saved in ALM by doing the following:
 
 1. In your build, add an additional build step and place the step in the correct place in the build order.
 1. In the Task catalogue, select the **Test** tab. A list of all available test tasks is displayed.
-1. From the Test tab, select the **HPE UFT ALM Lab Management** task and click **Add**. A new, empty task is added in red as part of your build plan.
+1. From the Test tab, select the **UFT ALM Lab Management** task and click **Add**. A new, empty task is added in red as part of your build plan.
 1. Provide the following information for your task:
     * **General ALM credential information:**  The general information for the tests, including the ALM server information, and the Test Lab identification information. 
     * **CDA provisioning information:**  The details for CDA provisioning on the ALM server. For details, see your ALM Lab Management documentation. 
