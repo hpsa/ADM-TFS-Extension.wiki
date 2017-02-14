@@ -16,7 +16,6 @@ You can run UFT tests stored on the file system, doing the following:
     * **Enabled:** Specify whether the step should be run as part of this build
     * **Continue on error:** Instructs the CI system to stop or continue the build if there is an error on this step.
     * **Always run:** Instructs the CI system to always run this step
-    * **Timeout:** The number of minutes that the step is allowed to run before the server cancels the task. A zero value indicates an infinite timeout.
 
 1. View the test results. After a test run, UFT automatically saves the run results as an artifact with the build. Navigate to the build artifacts specified in the Copy/Publish Artifact step and locate the **results.html** file to view the test results.
 
