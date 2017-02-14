@@ -8,9 +8,7 @@ You run UFT tests saved in ALM by doing the following:
 1. Click **Close** to edit your build step.
 1. Provide the following information for your task:
     * **Description** (optional): By default, the TFS CI system uses a preset descriptor for the task. Click the Rename button and provide a more meaningful name for your step. 
-    * **ALM server:** The ALM server from which to run the test. The ALM server address must be in the format: *http://ALM server name or IP:port/qcbin*.
-    
-    **TIP:** You may also need to connect to ALM using common registration mode. If this is the case, enter the URL format as *http://ALM server name or IP:port/qcbin/start_a.jsp?common=true*.
+    * **ALM server:** The ALM server from which to run the test. The ALM server address must be in the format: *http://ALM server name or IP:port/qcbin*. You may also need to connect to ALM using common registration mode. If this is the case, enter the URL format as *http://ALM server name or IP:port/qcbin/start_a.jsp?common=true*.
     * **User name:** The ALM user name to use to access the server. Ensure that the ALM user specified in this task has the correct permissions to open and run the UFT tests.
     For details on permissions, see *[Application Lifecycle Management Administrator Guide](http://alm-help.saas.hpe.com/en/12.53/online_help/Content/alm_ag.htm)*.
     * **Password:** The password for the ALM user specified above. 
