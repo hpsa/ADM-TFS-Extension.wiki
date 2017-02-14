@@ -3,8 +3,10 @@ If you are running UFT tests saved in ALM, as part of a test set or build verifi
 To set the configuration, do the following:
 
 1. In your build, add an additional build step and place the step in the correct place in the build order.
-1. In the Task catalogue, select the **Test** tab. A list of all available test tasks is displayed.
-1. From the Test tab, select the **UFT ALM Lab Management Environment** preparation task and click **Add**. A new, empty task is added in red as part of your build plan.
+1. In the Task catalogue, select the **Test** tab. A list of all available test tasks is displayed:
+   ![](https://github.com/hpsa/ADM-TFS-Extension/blob/master/UFTBuildTask/resources/screenshots/Test_Tasks.PNG)
+1. From the Test tab, select the **UFT ALM Lab Management Environment** preparation task and click **Add**. A new, empty task is added in red as part of your build plan:
+   ![](https://github.com/hpsa/ADM-TFS-Extension/blob/master/UFTBuildTask/resources/screenshots/Prep.PNG)
 1. Click **Close** to edit your build step.
 1. Provide the following information for your task:
     * **Description** (optional):  By default, the TFS CI system uses a preset descriptor for the task. Click the **Rename** button  and provide a more meaningful name for your step. 
@@ -29,6 +31,5 @@ For details on permissions, see the *[Application Lifecycle Management Administr
     * **Enabled:** Specify whether the step should be run as part of this build
     * **Continue on error:** Instructs the CI system to stop or continue the build if there is an error on this step.
     * **Always run:** Instructs the CI system to always run this step
-    * **Timeout:** The number of minutes that the step is allowed to run before the server cancels the task. A zero value indicates an infinite timeout.
 
 This configuration will be used as a build step in the appropriate place.
