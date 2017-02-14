@@ -4,11 +4,11 @@ To set the configuration, do the following:
 
 1. In your build, add an additional build step and place the step in the correct place in the build order.
 1. In the Task catalogue, select the **Test** tab. A list of all available test tasks is displayed.
-1. From the Test tab, select the **HPE UFT ALM Lab Management Environment** preparation task and click **Add**. A new, empty task is added in red as part of your build plan.
+1. From the Test tab, select the **UFT ALM Lab Management Environment** preparation task and click **Add**. A new, empty task is added in red as part of your build plan.
 1. Click **Close** to edit your build step.
 1. Provide the following information for your task:
     * **Description** (optional):  By default, the TFS CI system uses a preset descriptor for the task. Click the **Rename** button  and provide a more meaningful name for your step. 
-    * **ALM server:** The ALM server from which to run the test. The ALM server address must be in the format: *http://<ALM server name or IP>:<port>/qcbin*.
+    * **ALM server:** The ALM server from which to run the test. The ALM server address must be in the format: *http://ALM server name or IP:port/qcbin*.
     * **User name:**  The ALM user name to use to access the server. Ensure that the ALM user specified in this task has the correct permissions to open and run the UFT tests.
 For details on permissions, see the *[Application Lifecycle Management Administrator Guide](http://alm-help.saas.hpe.com/en/12.53/online_help/Content/alm_ag.htm)*.
     * **Password:**  The password for the ALM user specified above. 
