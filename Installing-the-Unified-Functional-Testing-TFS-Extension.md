@@ -2,7 +2,7 @@ Before you can run UFT tests as part of your build on a TFS CI system, you have 
 
 **NOTE:** 
 * You must have Administrator privileges to install the Extension.
-* To use the ADM TFS Extension, you must use the TFS Agent in UI mode by double-clicking it to start the agent. Ensure that you set this option in the **config.cmd** script.
+* To use the UFT TFS Extension, you must use the TFS Agent in UI mode by double-clicking it to start the agent. Ensure that you set this option in the **config.cmd** script.
 
 1. Install UFT on the TFS agent machine.
 1. [Download the TFS extension files](https://github.com/hpsa/ADM-TFS-Extension/tree/master/installation), including the UFT.zip file, .vsix file, and the unpack.ps1 script: . You can also find the TFS Extension in the TFS Marketplace, with the name **Unified Functional Testing**.
