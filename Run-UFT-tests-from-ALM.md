@@ -2,7 +2,7 @@ You run UFT tests saved in ALM by doing the following:
 
 1. In your build, add an additional build step and place the step in the correct place in the build order.
 1. In the Task catalogue, select the **Test** tab. A list of all available test tasks is displayed.
-1. From the Test tab, select the **HPE UFT ALM Execution** task and click **Add**. A new, empty task is added in red as part of your build plan.
+1. From the Test tab, select the **UFT ALM Execution** task and click **Add**. A new, empty task is added in red as part of your build plan.
 1. Click **Close** to edit your build step.
 1. Provide the following information for your task:
     * **Description** (optional): By default, the TFS CI system uses a preset descriptor for the task. Click the Rename button and provide a more meaningful name for your step. 
