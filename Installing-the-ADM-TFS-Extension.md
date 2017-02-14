@@ -6,7 +6,6 @@ Before you can run UFT tests as part of your build on a TFS CI system, you have 
 
 1. Install UFT on the machine that hosts the TFS server.
 1. Download the TFS extension files: [https://github.com/hpsa/ADM-TFS-Extension/tree/master/installation](https://github.com/hpsa/ADM-TFS-Extension/tree/master/installation)
-1. Unzip the downloaded folder from the download location.
 1. Run the **unpack** Powershell script. This unpacks the necessary files for the extension and UFT agent to run and sets the system environmental variables appropriately.
 1. From the main Start Page of the server, in the toolbar, click the **Browse Store** button  and select Browse TFS Extensions. The Team Foundation Server Extensions page opens.
 1. At the bottom of the page, in the Manage Extensions box, click the **Manage Extensions** button. The Manage Extensions page opens.
