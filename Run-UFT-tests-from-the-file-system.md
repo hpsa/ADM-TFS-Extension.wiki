@@ -9,7 +9,7 @@ You can run UFT tests stored on the file system, doing the following:
     * **Tests:** The test, test batch file, or folder containing the tests to run. For multiple tests, the test path or test name should be separated by a comma.
     * **Timeout:** The amount of time (in seconds) to wait if there is a problem opening or running a test. If the field is left blank, there is no tiemout.
  
-1. From the **Utility** tab, add an addition **Copy/Publish Artifact** step and specify the options for this step.
+1. From the **Utility** tab, add an additional **Copy/Publish Artifact** step and specify the options for this step.
 1. Configure the CI system control options for the step, including:
     * **Enabled:** Specify whether the step should be run as part of this build
     * **Continue on error:** Instructs the CI system to stop or continue the build if there is an error on this step.
