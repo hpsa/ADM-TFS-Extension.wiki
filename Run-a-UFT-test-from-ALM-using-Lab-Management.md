@@ -8,7 +8,7 @@ You can run UFT tests saved in ALM by doing the following:
 1. From the Test tab, select the **UFT ALM Lab Management** task and click **Add**. A new, empty task is added in red as part of your build plan:
    ![](https://github.com/hpsa/ADM-TFS-Extension/blob/master/UFTBuildTask/resources/screenshots/screen2.png)
 1. Provide the following information for your task:
-    * **General ALM credential information:**  The general information for the tests, including the ALM server information, and the Test Lab identification information. 
+    * **General ALM credential information:**  The general information for the tests, including the ALM server information, and the Test Lab identification information. You may also need to connect to ALM using common registration mode. If this is the case, enter the URL format as *http://ALM server name or IP:port/qcbin/start_a.jsp?common=true*.
     * **CDA provisioning information:**  The details for CDA provisioning on the ALM server. For details, see your ALM Lab Management documentation. 
     For details on an individual option, click the Information bubble next to the option.
 
