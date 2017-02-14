@@ -12,6 +12,7 @@ Before you can run UFT tests as part of your build on a TFS CI system, you have 
 1. In the Manage Extensions page, click the **Upload New Extension** button. Then, in the dialog, navigate to the director where the **.vsix** file you download is saved.
 1. Select the **.vsix** file you downloaded and click **Upload**.
 1. In the Install new extension dialog box, click **OK** again. The TFS server pauses for a few moments while uploading and installing the extension.
+1. In the list of installed extensions, mouse over on the uploaded extension and click the **Install** button to install the extension.
 1. In the window that opens, select which collections for which the extension is used.
 
-The HPE Application Automation Tools Extension extension is now displayed a valid extension for the server and can be used to run UFT tests.
+The Application Automation Tools Extension extension is now displayed a valid extension for the server and can be used to run UFT tests.
