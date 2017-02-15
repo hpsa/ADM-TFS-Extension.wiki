@@ -25,5 +25,5 @@ You run UFT tests saved in ALM by doing the following:
     * **Always run:** Instructs the CI system to always run this step
 
 1. Run the build step. When the build runs, the test runs as a build task with the specified settings.
-   If you manually stop the build from the TFS server, the UFT process remains in use and you are unable to continue running the test by connecting to ALM. To fix this, manually stop the **UFT.exe** and **UFTRemoteAgent.exe** process and resume the build from the TFS server.
+    If you manually stop the build from the TFS server, the UFT process remains in use and you are unable to continue running the test by connecting to ALM. To fix this, manually stop the **UFT.exe** and **UFTRemoteAgent.exe** process and resume the build from the TFS server.
 1. After a test run, UFT automatically saves a link the run results on ALM as an artifact with the build. Navigate to the build artifacts specified in the Copy/Publish Artifact step and locate the link to view the test results.
