@@ -1,6 +1,6 @@
 You can run UFT tests saved in ALM by doing the following:
 
-**NOTE:** You must set the environment configuration for the application being tested before this task. For details, see [Configure the application environment for an ALM Test Lab step](https://github.com/hpsa/ADM-TFS-Extension/wiki/Configure-the-application-environment-for-an-ALM-Test-Lab-step).
+**NOTE:** You must set the environment configuration for the application being tested before this task. For details, see [Configure the application environment for an ALM Test Lab step](https://github.com/hpsa/ADM-TFS-Extension/wiki/Configure-the-application-environment-for-an-ALM-Test-using-Lab-Management).
 
 1. In your build, add an additional build step and place the step in the correct place in the build order.
 1. In the Task catalogue, select the **Test** tab. A list of all available test tasks is displayed:
