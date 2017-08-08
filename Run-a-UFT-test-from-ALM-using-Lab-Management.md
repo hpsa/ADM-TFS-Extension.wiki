@@ -18,4 +18,6 @@ You can run UFT tests saved in ALM by doing the following:
     * **Always run:** Instructs the CI system to always run this step
 
 1. Run the build step. When the build runs, the test runs as a build task with the specified settings.
-1. View the test results. UFT automatically saves a link to the run results on ALM as an artifact with the build. View this link on the <b>Summary</b> tab of the run results.
+1. View the test results. UFT automatically saves a link to the run results on ALM as an artifact with the build. View this link on the <b>Summary</b> tab of the run results. 
+For example:
+![](https://github.com/hpsa/ADM-TFS-Extension/blob/master/UFTBuildTask/resources/screenshots/run-results-summary.png)
