@@ -32,4 +32,4 @@ For details on permissions, see the *[Application Lifecycle Management Administr
     * **Continue on error:** Instructs the CI system to stop or continue the build if there is an error on this step.
     * **Always run:** Instructs the CI system to always run this step
 
-This configuration will be used as a build step in the appropriate place.
+This configuration will be used as a build step in the appropriate place. 
